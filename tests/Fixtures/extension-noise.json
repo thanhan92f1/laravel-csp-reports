@@ -1,0 +1,27 @@
+[
+  {
+    "type": "csp-violation",
+    "age": 10,
+    "url": "https://www.example.com/",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "body": {
+      "blockedURL": "chrome-extension://abcdefghijklmnopabcdefghijklmnop/inject.js",
+      "disposition": "enforce",
+      "documentURL": "https://www.example.com/",
+      "effectiveDirective": "script-src-elem"
+    }
+  },
+  {
+    "type": "csp-violation",
+    "age": 11,
+    "url": "https://www.example.com/",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64; rv:133.0) Gecko/20100101 Firefox/133.0",
+    "body": {
+      "blockedURL": "inline",
+      "disposition": "enforce",
+      "documentURL": "https://www.example.com/",
+      "effectiveDirective": "style-src-elem",
+      "sourceFile": "moz-extension://8b1c2d3e-0000-4000-8000-000000000000/content.js"
+    }
+  }
+]

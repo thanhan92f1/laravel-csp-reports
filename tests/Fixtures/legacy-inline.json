@@ -1,0 +1,11 @@
+{
+  "csp-report": {
+    "document-uri": "https://www.example.com/",
+    "violated-directive": "style-src 'self'",
+    "original-policy": "default-src 'self'",
+    "blocked-uri": "inline",
+    "line-number": "3",
+    "status-code": 200,
+    "script-sample": "body { color: red; }"
+  }
+}

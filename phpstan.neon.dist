@@ -1,0 +1,17 @@
+includes:
+  - vendor/larastan/larastan/extension.neon
+  - vendor/phpstan/phpstan-phpunit/extension.neon
+
+parameters:
+  level: 8
+  paths:
+    - src
+    - database
+    - tests
+  treatPhpDocTypesAsCertain: false
+  reportUnmatchedIgnoredErrors: false
+  ignoreErrors:
+    # TestResponse is generic only in newer Laravel 11 releases.
+    -
+      identifier: missingType.generics
+      path: tests/*

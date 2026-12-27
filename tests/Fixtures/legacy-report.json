@@ -1,0 +1,16 @@
+{
+  "csp-report": {
+    "document-uri": "https://www.example.com/account/settings?token=abc123&email=user%40example.com#profile",
+    "referrer": "https://www.example.com/login?next=%2Faccount",
+    "violated-directive": "script-src-elem",
+    "effective-directive": "script-src-elem",
+    "original-policy": "default-src 'self'; script-src 'self'; report-uri /csp-reports",
+    "disposition": "enforce",
+    "blocked-uri": "https://cdn.example.net/libs/widget.js?v=42",
+    "line-number": 17,
+    "column-number": 9,
+    "source-file": "https://www.example.com/assets/app.js?id=5",
+    "status-code": 200,
+    "script-sample": ""
+  }
+}
