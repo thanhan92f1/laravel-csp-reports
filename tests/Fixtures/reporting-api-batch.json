@@ -1,0 +1,118 @@
+[
+  {
+    "type": "csp-violation",
+    "age": 53531,
+    "url": "https://www.example.com/checkout?order=1001",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0",
+    "body": {
+      "blockedURL": "data:image/png;base64,iVBORw0KGgo=",
+      "columnNumber": 12,
+      "disposition": "report",
+      "documentURL": "https://www.example.com/checkout?order=1001",
+      "effectiveDirective": "img-src",
+      "lineNumber": 4,
+      "originalPolicy": "img-src 'self'; report-to csp-endpoint",
+      "referrer": "https://www.example.com/cart",
+      "sample": "",
+      "sourceFile": "https://www.example.com/checkout",
+      "statusCode": 200
+    }
+  },
+  {
+    "type": "csp-violation",
+    "age": 120,
+    "url": "https://www.example.com/blog/post-1",
+    "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_5) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15",
+    "body": {
+      "blockedURL": "eval",
+      "disposition": "enforce",
+      "documentURL": "https://www.example.com/blog/post-1",
+      "effectiveDirective": "script-src",
+      "sample": "alert(document.domain)",
+      "statusCode": 200
+    }
+  },
+  {
+    "type": "deprecation",
+    "age": 27,
+    "url": "https://www.example.com/legacy",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "body": {
+      "id": "UnloadHandler",
+      "anticipatedRemoval": "2026-01-01",
+      "lineNumber": 10,
+      "columnNumber": 3,
+      "message": "Unload event listeners are deprecated and will be removed.",
+      "sourceFile": "https://www.example.com/js/legacy.js?build=7"
+    }
+  },
+  {
+    "type": "intervention",
+    "age": 5,
+    "url": "https://www.example.com/feed",
+    "user_agent": "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) SamsungBrowser/26.0 Chrome/122.0.0.0 Mobile Safari/537.36",
+    "body": {
+      "id": "HeavyAdIntervention",
+      "message": "Ad was removed because its network usage exceeded the limit.",
+      "sourceFile": "https://ads.example.net/frame.js",
+      "lineNumber": 1,
+      "columnNumber": 1
+    }
+  },
+  {
+    "type": "coep",
+    "age": 1,
+    "url": "https://www.example.com/editor",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Edg/131.0.0.0",
+    "body": {
+      "type": "corp",
+      "blockedURL": "https://images.example.net/photo.jpg?sig=secret",
+      "destination": "image",
+      "disposition": "reporting"
+    }
+  },
+  {
+    "type": "coop",
+    "age": 2,
+    "url": "https://www.example.com/popup",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "body": {
+      "type": "navigation-from-response",
+      "disposition": "enforce",
+      "effectivePolicy": "same-origin",
+      "previousResponseURL": "https://login.example.org/callback?code=xyz"
+    }
+  },
+  {
+    "type": "crash",
+    "age": 42,
+    "url": "https://www.example.com/report/big",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "body": {
+      "reason": "oom"
+    }
+  },
+  {
+    "type": "network-error",
+    "age": 300,
+    "url": "https://www.example.com/api/items?page=2",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "body": {
+      "sampling_fraction": 1.0,
+      "referrer": "https://www.example.com/list?q=private",
+      "server_ip": "203.0.113.20",
+      "protocol": "h2",
+      "method": "GET",
+      "status_code": 0,
+      "elapsed_time": 143,
+      "phase": "connection",
+      "type": "tcp.timed_out"
+    }
+  },
+  {
+    "type": "unknown-future-type",
+    "age": 1,
+    "url": "https://www.example.com/",
+    "body": {}
+  }
+]
