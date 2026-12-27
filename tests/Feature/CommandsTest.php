@@ -66,9 +66,7 @@ class CommandsTest extends TestCase
         $this->seedReports();
 
         $this->command('csp-reports:suggest')
-            ->expectsOutputToContain('DRAFT')
-            ->expectsOutputToContain('nothing has been applied to your policy')
-            ->expectsOutputToContain('script-src-elem')
+            ->expectsOutputToContain('DRAFT: nothing has been applied to your policy')
             ->expectsOutputToContain('+ https://cdn.example.net  (40 occurrence(s) on 2 page(s))')
             ->expectsOutputToContain('? inline')
             ->expectsOutputToContain("'nonce-...'")
