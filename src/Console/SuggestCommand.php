@@ -64,9 +64,9 @@ final class SuggestCommand extends ReportCommand
             return self::SUCCESS;
         }
 
-        $this->components->warn('DRAFT - review every line before changing your policy. Nothing has been applied.');
-        $this->line("Based on CSP violations last seen in the last {$days} day(s). Blocked resources may be attacks or");
-        $this->line('browser extensions; only allow sources you recognise and need.');
+        $this->components->warn('DRAFT: nothing has been applied to your policy.');
+        $this->line('Review every line before using it. Blocked resources may be attacks or browser');
+        $this->line("extensions; only allow sources you recognise. Based on the last {$days} day(s).");
 
         foreach ($suggestions as $directive => $list) {
             $this->newLine();

@@ -251,7 +251,10 @@ Groups CSP violations by directive and drafts the source expressions that
 would allow them:
 
 ```
-DRAFT - review every line before changing your policy. Nothing has been applied.
+WARN  DRAFT: nothing has been applied to your policy.
+
+Review every line before using it. Blocked resources may be attacks or browser
+extensions; only allow sources you recognise. Based on the last 30 day(s).
 
 script-src-elem
   + https://cdn.example.net  (40 occurrence(s) on 2 page(s))
